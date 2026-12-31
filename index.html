@@ -14,7 +14,7 @@
 :root{color-scheme:light;--ink:#3b3a5a;--rose:#72479c;--soft:#fbe4f4;--bg:#fffdf6;--mute:#5f5e7e}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:500 16px Quicksand,ui-rounded,-apple-system,sans-serif}
-main{max-width:480px;margin:0 auto;padding:20px 16px 100px}
+main{max-width:480px;margin:0 auto;padding:20px 28px 140px}
 h1{font:600 28px Fredoka,ui-rounded,sans-serif;margin:6px 0 14px}
 h2{font:600 19px Fredoka,ui-rounded,sans-serif;margin:22px 0 10px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -35,7 +35,7 @@ textarea{min-height:150px}label{display:block;font-weight:700;font-size:14px;mar
 .tags{display:flex;flex-direction:column;gap:3px;width:78px}.tags span{font-size:11px;font-weight:700;border-radius:8px;padding:2px 6px;text-align:center;background:#f1e6fa;color:#5a3088}.tags span+span{background:var(--soft);color:#8c2650}
 .cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}.cal button{padding:2px 0;border:0;border-radius:12px;color:var(--ink);font-weight:400;min-height:48px;font-size:14px}.cal button small{display:block;font-size:10px;color:var(--rose);font-weight:700}.cal button.p{background:var(--rose);color:#fff}.cal .p small{color:var(--ink)}
 .bar{height:10px;border-radius:5px;background:var(--soft);overflow:hidden;margin:6px 0}.bar i{display:block;height:100%;background:var(--rose)}
-nav{position:fixed;left:0;right:0;bottom:0;background:#fff;display:flex;justify-content:center;padding:6px 4px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -4px 14px #4a55901a}
+nav{position:fixed;left:12px;right:12px;margin:0 auto;max-width:456px;bottom:calc(28px + env(safe-area-inset-bottom));border-radius:30px;background:#fff;display:flex;justify-content:center;padding:6px;box-shadow:0 -4px 14px #4a55901a}
 nav button{border:0;flex:1;max-width:96px;padding:0 2px;font-size:13px}nav button.p{background:var(--soft);color:var(--rose)}
 img.rec{width:100%;border-radius:12px;box-shadow:0 4px 16px #0002}
 body{background:radial-gradient(circle at 100% 0,#fbd5ea 0,transparent 45%),radial-gradient(circle at 0 35%,#e4d7fc 0,transparent 45%),radial-gradient(circle at 100% 80%,#fff0c2 0,transparent 35%),#fdf8ff;background-attachment:fixed}
